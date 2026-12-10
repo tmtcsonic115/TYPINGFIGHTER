@@ -1,0 +1,71 @@
+// ════════════════════════════════════════════════════════════
+// 中英快打 擴充包：國小英文字彙包（一）
+//   放在遊戲的 dlc 資料夾就會自動加入題目，刪掉這個檔案就會移除
+//   格式和 words.js 一樣：['要打的字', '對照提示'],
+// ════════════════════════════════════════════════════════════
+DLC({
+  id: 'en_elem_1',
+  name: '國小英文字彙包（一）',
+  words: {
+    en: [
+      [ // 第1級：3～5 個字母
+        ['ant','螞蟻'],['bag','書包'],['bed','床'],['bee','蜜蜂'],['big','大的'],['box','盒子'],['boy','男孩'],['bus','公車'],
+        ['car','汽車'],['cup','杯子'],['cow','乳牛'],['day','白天'],['egg','蛋'],['eye','眼睛'],['fan','電扇'],['hat','帽子'],
+        ['hot','熱的'],['ice','冰'],['jam','果醬'],['key','鑰匙'],['leg','腿'],['map','地圖'],['mom','媽媽'],['dad','爸爸'],
+        ['new','新的'],['old','舊的'],['pig','豬'],['six','六'],['ten','十'],['two','二'],['one','一'],
+        ['toy','玩具'],['yes','是'],['zoo','動物園'],['arm','手臂'],['ear','耳朵'],['art','美術'],['bike','腳踏車'],['boat','船'],
+        ['cold','冷的'],['desk','書桌'],['door','門'],['duck','鴨子'],['face','臉'],['farm','農場'],['five','五'],['four','四'],
+        ['frog','青蛙'],['game','遊戲'],['girl','女孩'],['gift','禮物'],['hand','手'],['head','頭'],['home','家'],['kite','風箏'],
+        ['lamp','檯燈'],['love','愛'],['nine','九'],['nose','鼻子'],['park','公園'],['pink','粉紅色'],['rice','米飯'],
+        ['ship','輪船'],['shoe','鞋子'],['sock','襪子'],['soup','湯'],['tall','高的'],['tea','茶'],['toe','腳趾'],
+        ['wolf','狼'],['zero','零'],['bread','麵包'],['chair','椅子'],['class','班級'],['clock','時鐘'],['eight','八'],['three','三'],
+        ['seven','七'],['grape','葡萄'],['horse','馬'],['house','房子'],['juice','果汁'],['lemon','檸檬'],['mango','芒果'],['mouse','老鼠'],
+        ['mouth','嘴巴'],['paper','紙'],['pizza','披薩'],['peach','桃子'],['ruler','尺'],['sheep','綿羊'],['shirt','襯衫'],['shark','鯊魚'],
+        ['snake','蛇'],['sport','運動'],['spoon','湯匙'],['sweet','甜的'],['table','桌子'],['teeth','牙齒'],['tooth','牙齒（一顆）'],['whale','鯨魚'],
+        ['white','白色'],['black','黑色'],['brown','咖啡色'],['zebra','斑馬'],['sleep','睡覺'],['swim','游泳'],['walk','走路'],['eat','吃'],
+        ['drink','喝'],['play','玩'],['draw','畫畫'],['cook','煮飯'],['clean','打掃'],['open','打開'],['close','關上'],['look','看'],
+      ],
+      [ // 第2級：6～8 個字母
+        ['animal','動物'],['banana','香蕉'],['basket','籃子'],['bottle','瓶子'],['brother','兄弟'],['sister','姊妹'],['mother','母親'],['father','父親'],
+        ['candle','蠟燭'],['carrot','紅蘿蔔'],['castle','城堡'],['cheese','起司'],['circle','圓形'],['cookie','餅乾'],['crayon','蠟筆'],['doctor','醫生'],
+        ['donkey','驢子'],['eraser','橡皮擦'],['finger','手指'],['giraffe','長頸鹿'],['hamster','倉鼠'],['island','島'],['jacket','夾克'],
+        ['kitten','小貓'],['ladder','梯子'],['lizard','蜥蜴'],['market','市場'],['monkey','猴子'],['noodles','麵條'],['number','數字'],['office','辦公室'],
+        ['parent','父母'],['pencil','鉛筆'],['pepper','胡椒'],['pillow','枕頭'],['potato','馬鈴薯'],['puppy','小狗'],['rocket','火箭'],['sandwich','三明治'],
+        ['shadow','影子'],['singer','歌手'],['soccer','足球'],['spider','蜘蛛'],['spring','春天'],['autumn','秋天'],['square','正方形'],['station','車站'],
+        ['student','學生'],['sunny','晴朗的'],['cloudy','多雲的'],['rainy','下雨的'],['windy','颳風的'],['snowy','下雪的'],['sweater','毛衣'],['tomato','番茄'],
+        ['tongue','舌頭'],['toilet','馬桶'],['turtle','烏龜'],['umbrella','雨傘'],['sneaker','運動鞋'],['village','村莊'],['volcano','火山'],['weather','天氣'],
+        ['window','窗戶'],['yellow','黃色'],['airport','機場'],['bedroom','臥室'],['blanket','毯子'],['cartoon','卡通'],['purple','紫色'],['country','國家'],
+        ['dessert','甜點'],['farmer','農夫'],['hospital','醫院'],['husband','丈夫'],['homework','回家作業'],['notebook','筆記本'],['popcorn','爆米花'],
+        ['Monday','星期一'],['Tuesday','星期二'],['Friday','星期五'],['Sunday','星期日'],['January','一月'],['October','十月'],['birthday','生日'],['holiday','假日'],
+      ],
+      [ // 第3級：9 個字母以上
+        ['afternoon','下午'],['apartment','公寓'],['astronaut','太空人'],['bookstore','書店'],['breakfast','早餐'],['classroom','教室'],['dangerous','危險的'],
+        ['delicious','好吃的'],['elephant','大象'],['excellent','優秀的'],['favorite','最喜歡的'],['firefighter','消防員'],['grandfather','祖父'],['grandmother','祖母'],
+        ['hamburger','漢堡'],['helicopter','直升機'],['interesting','有趣的'],['jellyfish','水母'],['kangaroo','袋鼠'],['badminton','羽毛球'],
+        ['crocodile','鱷魚'],['dragonfly','蜻蜓'],['watermelon','西瓜'],['pineapple','鳳梨'],['toothbrush','牙刷'],
+        ['Wednesday','星期三'],['Thursday','星期四'],['Saturday','星期六'],['September','九月'],['November','十一月'],['December','十二月'],['February','二月'],
+        ['restaurant','餐廳'],['supermarket','超級市場'],['programmer','程式設計師'],['scientist','科學家'],['policeman','警察'],['principal','校長'],
+        ['everything','每件事'],['everybody','每個人'],['sometimes','有時候'],
+        ['yesterday','昨天'],['tomorrow','明天'],['Christmas','聖誕節'],['Halloween','萬聖節'],['Thanksgiving','感恩節'],['television','電視'],['vegetable','蔬菜'],['chopsticks','筷子'],['dictionary','字典'],
+      ],
+    ],
+  },
+  sentences: {
+    en: [
+      ['I have a dog.','我有一隻狗。'],['She is my sister.','她是我姊姊。'],['This is my bag.','這是我的書包。'],['I am ten.','我十歲。'],
+      ['Sit down, please.','請坐下。'],['Stand up, please.','請起立。'],['Be quiet, please.','請安靜。'],['May I come in?','我可以進來嗎？'],
+      ['What time is it?','現在幾點？'],['It is seven.','七點了。'],['How old are you?','你幾歲？'],['I like apples.','我喜歡蘋果。'],
+      ['Do you like milk?','你喜歡牛奶嗎？'],['Yes, I do.','是的，我喜歡。'],['No, I do not.','不，我不喜歡。'],['Can you swim?','你會游泳嗎？'],
+      ['I can ride a bike.','我會騎腳踏車。'],['Let us sing!','我們來唱歌！'],['Look at the bird.','看那隻鳥。'],['It is sunny today.','今天是晴天。'],
+      ['I am hungry.','我餓了。'],['I am thirsty.','我口渴了。'],['I am tired.','我累了。'],['Where are you?','你在哪裡？'],
+      ['I am at home.','我在家。'],['Who is he?','他是誰？'],['He is my friend.','他是我的朋友。'],['What color is it?','它是什麼顏色？'],
+      ['It is green.','它是綠色的。'],['How many cats?','有幾隻貓？'],['I see three cats.','我看到三隻貓。'],['Happy birthday!','生日快樂！'],
+      ['Merry Christmas!','聖誕快樂！'],['Happy New Year!','新年快樂！'],['Good night, Mom.','媽媽晚安。'],['See you tomorrow.','明天見。'],
+      ['Have a nice day.','祝你有美好的一天。'],['Excuse me.','不好意思。'],['I am sorry.','對不起。'],['That is okay.','沒關係。'],
+      ['Clean your desk.','整理你的書桌。'],['Turn off the light.','把燈關掉。'],['Close the window.','把窗戶關上。'],['Let us go to school.','我們去上學吧。'],
+      ['I go to bed at nine.','我九點睡覺。'],['My dad is tall.','我爸爸很高。'],['The bus is coming.','公車來了。'],['Fish can swim.','魚會游泳。'],
+      ['Birds can fly.','鳥會飛。'],['I love my family.','我愛我的家人。'],['Typing is easy.','打字很簡單。'],['Eyes on the screen.','眼睛看螢幕。'],
+      ['Hands on the keys.','手放在鍵盤上。'],['You did a great job!','你做得很好！'],['Try it again.','再試一次。'],['Practice makes perfect.','熟能生巧。'],
+    ],
+  },
+});
